@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preethiha Manihandan | Student Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home">Preethiha Manihandan</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="home">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="intro">
+        <p class="badge">Open to projects and internships</p>
+        <h1>Hi, I’m <span>Preethiha Manihandan</span></h1>
+        <p class="role">Information Technology Student</p>
+        <p class="lead">Building <strong>AI-powered</strong> and <strong>web solutions</strong> for real-world problems.</p>
+        <a class="button" href="#contact">Get in touch →</a>
+        <a class="button ghost" href="#projects">View projects →</a>
+      </div>
+      <pre class="code"><code>const developer = {
+  focus: ['AI solutions', 'Web development'],
+  stack: ['React', 'Node.js', 'Python', 'MongoDB'],
+  goal: 'Solve real-world problems'
+};</code></pre>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I’m an Information Technology student passionate about software engineering, artificial intelligence and emerging technologies. I enjoy exploring new concepts, developing innovative projects and creating solutions to real-world problems. I believe in continuous learning and improving my technical skills.</p>
+      <ul class="tags"><li>Software Development</li><li>Artificial Intelligence</li><li>Web Development</li><li>Problem Solving</li><li>Database Management</li></ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card"><h3>B.Tech Information Technology</h3><p>Sri Sairam Engineering College</p></div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid"><div class="card"><h3>Programming</h3><p>C, C++, Python, Java</p></div><div class="card"><h3>Web Technologies</h3><p>HTML, CSS, React, Node.js</p></div><div class="card"><h3>Database</h3><p>MySQL, MongoDB, DBMS</p></div><div class="card"><h3>Tools and Concepts</h3><p>Git and GitHub, VS Code, Antigravity, Data Structures, OOP</p></div></div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid"><article><svg class="pic" viewBox="0 0 64 64" aria-hidden="true"><path d="M4 24 32 12l28 12-28 12z"/><path d="M16 30v14c8 9 24 9 32 0V30M56 26v18M52 50l4-6 4 6z"/></svg><h3>ScholarIQ</h3><p>An AI-powered scholarship guidance platform that helps students discover opportunities and understand their eligibility.</p></article><article><svg class="pic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10v44M18 54h28M10 18h44M14 18 6 36h16zM50 18l-8 18h16zM6 36c2 8 14 8 16 0M42 36c2 8 14 8 16 0"/></svg><h3>AI Product Comparator</h3><p>An intelligent platform that simplifies product comparisons and helps users make informed purchasing decisions.</p></article><article><svg class="pic" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 46V32a14 14 0 0 1 28 0v14M12 46h40v9H12zM32 4v7M10 14l5 5M54 14l-5 5M3 33h7M54 33h7"/></svg><h3>Rescue AI</h3><p>An AI-powered disaster management platform designed to support disaster prediction, emergency response and rescue coordination.</p></article></div>
+    </section>
+
+    <section id="contact">
+      <h2>Let’s work together</h2>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/preethiha-manihandan-5037a237a">Preethiha Manihandan</a></p>
+      <p>Email: <a href="mailto:preethihamanihandan@gmail.com">preethihamanihandan@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/Preethiha-source">github.com/Preethiha-source</a></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Preethiha Manihandan</footer>
+  <script src="script.js"></script>
+</body>
+</html>
